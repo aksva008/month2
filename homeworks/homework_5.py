@@ -1,9 +1,17 @@
-from datetime import datetime
+from datetime import datetime as dt
 
-def date_time(func):
+def checkout(func):
     def wrapper(*args, **kwargs):
-        print("date_time: start")
+        print("Время срабатывания", dt.now())
         result = func(*args, **kwargs)
         print("date_time: end")
+        print("конец")
         return result
     return wrapper
+
+@checkout
+def hello():
+    print("привет")
+
+hello()
+
