@@ -1,0 +1,7 @@
+# created by virtualenv automatically
+
+.venv
+*.db
+database.bd
+database.py
+практика.py
